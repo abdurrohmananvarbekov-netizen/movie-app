@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #22254b;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: 'Poppins', sans-serif;
+}
+
+.header-inner {
+    background-color: #373b69;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+.row2 {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+.fl {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btns, .btn, .prev, .next {
+    padding: 8px 18px;
+    border-radius: 6px;
+    border: none;
+    background-color: #22254b;
+    color: orange;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btns:hover, .btn:hover {
+    background-color: #4e5394;
+}
+
+input {
+    padding: 8px 15px;
+    border-radius: 5px;
+    outline: none;
+    border: 1px solid #373b69;
+    background-color: #22254b;
+    color: #fba60c;
+}
+
+.append {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.movie {
+    width: 250px;
+    background-color: #373b69;
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.movie img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.movie-info h3 {
+    font-size: 14px;
+    margin: 0;
+}
+
+.orange {
+    background-color: #22254b;
+    padding: 4px 8px;
+    border-radius: 4px;
+    color: orange;
+    font-weight: bold;
+}
+
+.date {
+    display: block;
+    padding: 0 15px 15px;
+    color: #ccc;
+    font-size: 12px;
+}
+
+.pn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.title {
+    color: orange;
+    font-size: 20px;
+    font-weight: bold;
+}

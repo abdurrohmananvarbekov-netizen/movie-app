@@ -16,6 +16,7 @@ function App() {
   useEffect(() => {
     const fetchMovies = async () => {
       try {
+        // MUHIM: URL-da https bo'lishi shart
         const res = await axios.get(
           `https://api.themoviedb.org/3/movie/${category}?api_key=${API_KEY}&page=${page}`
         );
@@ -30,6 +31,11 @@ function App() {
 
   // Qidiruv funksiyasi
   const handleSearch = () => {
+    // Agar search bo'sh bo'lsa, barcha kinolarni qaytaramiz
+    if (search.trim() === "") {
+      setFilteredMovies(movies);
+      return;
+    }
     const filtered = movies.filter(movie =>
       movie.title.toLowerCase().includes(search.toLowerCase())
     );
@@ -62,9 +68,14 @@ function App() {
 
       <div className="container">
         <div className="append">
-          {filteredMovies.map(movie => (
-            <MovieCard key={movie.id} movie={movie} />
-          ))}
+          {/* filteredMovies bo'sh bo'lishi ehtimolini tekshirish */}
+          {filteredMovies && filteredMovies.length > 0 ? (
+            filteredMovies.map(movie => (
+              <MovieCard key={movie.id} movie={movie} />
+            ))
+          ) : (
+            <p style={{color: "white"}}>Kino topilmadi yoki yuklanmoqda...</p>
+          )}
         </div>
 
         <div className="pn">
